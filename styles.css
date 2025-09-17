@@ -42,6 +42,12 @@
             padding: 5px;
         }
 
+        .nav .nav-link {
+            display: flex;
+            justify-content: space-between;
+        }
+
+
         .nav ul li:hover {
             color: rgb(123, 174, 230);;
             background-color: pink;
@@ -79,7 +85,7 @@
         }
 
         .item-card {
-            width: 85px;
+            width: 100%;
             height: 100px;
             box-shadow: 1px 1px 10px gray;
           /*  border: solid 1px pink;*/
@@ -138,7 +144,7 @@
         }
 
         .detail-product .desc-product{
-            width: 70;
+            width: 100%;
             padding-left: 3%;
         }
 
@@ -159,7 +165,7 @@
             color: white;
             cursor: pointer;
         }
-
+        
         .hamburger{
             display: none;
             flex-direction: column;
@@ -182,7 +188,8 @@
                 width: 70%;
             }
             .best-seller{
-                grid-template-columns: auto auto;
+                grid-template-columns: auto auto ;
+                justify-content: space-between;
             }
             .detail-product{
                 flex-direction: column;
@@ -196,12 +203,16 @@
             .hamburger{
                 display: flex;
             }
-            .nav ul{
+            .nav .nav-link{
                 display: none;
             }
-            #nav-toggle:checked + label + ul{
+            #nav-toggle:checked + label + .nav-link{
                 display: flex;
                 flex-direction: column;
-                margin-left: -5px;
+                ul{
+                    display: flex;
+                    flex-direction: column;
+                    margin-left: -5px;
+                }
             }
         }
